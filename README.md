@@ -12,7 +12,9 @@ Aplikasi ramalan cuaca untuk mengecek kondisi cuaca terkini dan perkiraan 7 hari
 <img width="937" height="254" alt="image" src="https://github.com/user-attachments/assets/2079eb75-36a1-4548-be14-2dc874d74026" />
 
 ## Tampilan di HP
-<img width="739" height="1600" alt="image" src="https://github.com/user-attachments/assets/9932667f-d6b8-4b01-be92-5c907fd67073" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9932667f-d6b8-4b01-be92-5c907fd67073" width="300" alt="Tampilan di HP" />
+</p>
 
 ## Features
 - Search weather by city name
